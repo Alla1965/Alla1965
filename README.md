@@ -90,11 +90,14 @@ A customizable productivity timer built with React.
 
 [🌐 Live Demo](https://pomodoro-app-react-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/pomodoro-app-react)
 
-### 🌍 REST Countries
+### 🌍 Galleria Slideshow Site
+<img width="2560" height="1440" alt="galleria-slideshow-site-beta vercel app_index html" src="https://github.com/user-attachments/assets/06f95764-defb-4698-8db2-632b2e3aa350" />
 
-An application for exploring information about countries using external data.
+A responsive art gallery website designed for exploring a collection of famous artworks through an interactive slideshow experience.
 
-**Key features:** API data, search, filtering and responsive layout.
+The application allows users to browse the gallery, open individual artwork pages, view detailed information about each painting, and navigate smoothly between artworks.
+
+**Key features:** View detailed information about each painting, dynamically render gallery content from JSON data, responsive layout for mobile, tablet, and desktop screens
 
 ---
 
