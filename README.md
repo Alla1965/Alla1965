@@ -62,7 +62,7 @@ A React application for discovering movies and exploring detailed movie informat
 
 **Key features:** REST API integration, search, filtering, routing, responsive UI and dynamic data rendering.
 
----
+[🌐 Live Demo](https://search-movies-ten-xi.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/search-movies)
 
 ### 🛒 Product Cart
 
