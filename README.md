@@ -71,6 +71,8 @@ An interactive shopping cart interface built with React.
 **Key features:** adding and removing products, quantity management, dynamic totals and responsive design.
 
 [🌐 Live Demo](https://product-list-with-cart-ten-woad.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/product-list-with-cart)
+<img width="1772" height="891" alt="image" src="https://github.com/user-attachments/assets/07fe0d59-fc43-453a-b76e-4804352ee6f0" />
+
 
 ### ⏱ Pomodoro App
 
