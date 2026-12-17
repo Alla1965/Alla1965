@@ -81,6 +81,7 @@ A customizable productivity timer built with React.
 **Key features:** interactive timer, configurable settings and responsive interface.
 
 [🌐 Live Demo](https://pomodoro-app-react-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/pomodoro-app-react)
+<img width="811" height="962" alt="image" src="https://github.com/user-attachments/assets/22463314-615f-43f4-8469-3385c392150e" />
 
 ### 🌍 REST Countries
 
