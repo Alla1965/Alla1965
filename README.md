@@ -54,7 +54,7 @@ A feature-rich note management application with searching, tags, archiving, them
 
 **Key features:** CRUD operations, search, tags, archive, theme settings, form validation and responsive design.
 
-[🌐 Live Demo ] (https://note-taking-web-app-chi-five.vercel.app/)
+[🌐 Live Demo](https://note-taking-web-app-vinb.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/note-taking-web-app)
 
 ### 🎬 Movie Search App
 
