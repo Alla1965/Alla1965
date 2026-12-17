@@ -100,7 +100,6 @@ The application allows users to browse the gallery, open individual artwork page
 **Key features:** View detailed information about each painting, dynamically render gallery content from JSON data, responsive layout for mobile, tablet, and desktop screens
 
 [🌐 Live Demo](https://galleria-slideshow-site-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/galleria-slideshow-site)
----
 
 ## 💡 How I Work
 
