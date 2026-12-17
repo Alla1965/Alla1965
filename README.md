@@ -8,7 +8,14 @@ I enjoy turning designs and ideas into functional interfaces, working with REST 
 
 I'm currently open to **freelance frontend projects** and opportunities to collaborate on web applications.
 
----
+🟢 Available for Freelance Projects
+
+## 📫 Connect With Me
+
+* LinkedIn: [Alla Savranska](https://www.linkedin.com/in/alla-savranska/)
+* GitHub: [@Alla1965](https://github.com/Alla1965)
+
+  🚀 What I Can Do
 
 ## 🛠 Tech Stack
 
@@ -50,8 +57,6 @@ I'm currently open to **freelance frontend projects** and opportunities to colla
 
 ### 📝 Note Taking App
 <img width="2560" height="1440" alt="note-taking-web-app-vinb vercel app_" src="https://github.com/user-attachments/assets/84e2f9e9-1fb0-4baa-9bf8-383d14f30769" />
-
-
 
 A feature-rich note management application with searching, tags, archiving, theme customization, and responsive UI.
 
@@ -133,10 +138,5 @@ I'm open to small and medium-sized frontend projects, including:
 If you have a project or an idea you'd like to discuss, feel free to contact me.
 
 ---
-
-## 📫 Connect With Me
-
-* LinkedIn: [Alla Savranska](https://www.linkedin.com/in/alla-savranska/)
-* GitHub: [@Alla1965](https://github.com/Alla1965)
 
 Thanks for visiting my profile!
