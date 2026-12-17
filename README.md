@@ -77,6 +77,7 @@ A React application for discovering movies and exploring detailed movie informat
 [🌐 Live Demo](https://search-movies-ten-xi.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/search-movies)
 
 ### 🛒 Product Cart
+<img width="1280" height="720" alt="product-list-with-cart-ten-woad vercel app_" src="https://github.com/user-attachments/assets/157a6dc1-f40a-4020-bdfa-2bd90eb39068" />
 
 
 
