@@ -65,15 +65,14 @@ A React application for discovering movies and exploring detailed movie informat
 [🌐 Live Demo](https://search-movies-ten-xi.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/search-movies)
 
 ### 🛒 Product Cart
+<img width="5160" height="1440" alt="product-list-with-cart-ten-woad vercel app_" src="https://github.com/user-attachments/assets/ead4b1f0-1380-4507-a070-305913ce4f94" />
+
 
 An interactive shopping cart interface built with React.
 
 **Key features:** adding and removing products, quantity management, dynamic totals and responsive design.
 
 [🌐 Live Demo](https://product-list-with-cart-ten-woad.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/product-list-with-cart)
-
-![Uploading product-list-with-cart-ten-woad.vercel.app_.png…]()
-
 
 
 ### ⏱ Pomodoro App
@@ -83,7 +82,6 @@ A customizable productivity timer built with React.
 **Key features:** interactive timer, configurable settings and responsive interface.
 
 [🌐 Live Demo](https://pomodoro-app-react-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/pomodoro-app-react)
-<img width="811" height="962" alt="image" src="https://github.com/user-attachments/assets/22463314-615f-43f4-8469-3385c392150e" />
 
 ### 🌍 REST Countries
 
