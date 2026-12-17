@@ -77,7 +77,7 @@ A React application for discovering movies and exploring detailed movie informat
 [🌐 Live Demo](https://search-movies-ten-xi.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/search-movies)
 
 ### 🛒 Product Cart
-<img width="5160" height="1440" alt="product-list-with-cart-ten-woad vercel app_" src="https://github.com/user-attachments/assets/ead4b1f0-1380-4507-a070-305913ce4f94" />
+
 
 
 An interactive shopping cart interface built with React.
