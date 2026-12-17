@@ -101,6 +101,14 @@ The application allows users to browse the gallery, open individual artwork page
 
 [🌐 Live Demo](https://galleria-slideshow-site-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/galleria-slideshow-site)
 
+### 🌍 Space Tourism Website
+
+A responsive multi-page space tourism website that provides an immersive way to explore destinations, meet crew members, and discover technologies used in space exploration.
+
+**Key features:** multi-page website layout, responsive layout for mobile, tablet, and desktop screens
+
+[🌐 Live Demo](https://space-tourism-website-main-gules.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/space-tourism-website-main)
+
 ## 💡 How I Work
 
 I focus on writing understandable and maintainable code, breaking interfaces into reusable components, and building applications step by step from requirements to implementation.
