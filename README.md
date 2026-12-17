@@ -102,6 +102,8 @@ The application allows users to browse the gallery, open individual artwork page
 [🌐 Live Demo](https://galleria-slideshow-site-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/galleria-slideshow-site)
 
 ### 🌍 Space Tourism Website
+<img width="2560" height="1440" alt="space-tourism-website-main-gules vercel app_pages_destination-moon html" src="https://github.com/user-attachments/assets/6ffc84c7-c119-4c15-a4a0-9b70a71936e7" />
+
 
 A responsive multi-page space tourism website that provides an immersive way to explore destinations, meet crew members, and discover technologies used in space exploration.
 
