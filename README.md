@@ -57,7 +57,7 @@ I'm currently open to **freelance frontend projects** and opportunities to colla
 
 ### 📝 Note Taking App
 
-<img width="1280" height="720" alt="note-taking-web-app-vinb vercel app_" src="https://github.com/user-attachments/assets/fb4643fc-27ea-4b49-aacb-4f3d057f562e" />
+<img width="100%" alt="note-taking-web-app-vinb vercel app_" src="https://github.com/user-attachments/assets/fb4643fc-27ea-4b49-aacb-4f3d057f562e" />
 
 
 A feature-rich note management application with searching, tags, archiving, theme customization, and responsive UI.
@@ -67,7 +67,7 @@ A feature-rich note management application with searching, tags, archiving, them
 [🌐 Live Demo](https://note-taking-web-app-vinb.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/note-taking-web-app)
 
 ### 🎬 Movie Search App
-<img width="2560" height="1440" alt="search-movies-ten-xi vercel app_" src="https://github.com/user-attachments/assets/fbddd1b3-b0db-465f-84d9-5a5382394134" />
+<img width="100%"  alt="search-movies-ten-xi vercel app_" src="https://github.com/user-attachments/assets/fbddd1b3-b0db-465f-84d9-5a5382394134" />
 
 
 A React application for discovering movies and exploring detailed movie information.
@@ -77,7 +77,7 @@ A React application for discovering movies and exploring detailed movie informat
 [🌐 Live Demo](https://search-movies-ten-xi.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/search-movies)
 
 ### 🛒 Product Cart
-<img width="1280" height="720" alt="product-list-with-cart-ten-woad vercel app_" src="https://github.com/user-attachments/assets/157a6dc1-f40a-4020-bdfa-2bd90eb39068" />
+<img width="100%"  alt="product-list-with-cart-ten-woad vercel app_" src="https://github.com/user-attachments/assets/157a6dc1-f40a-4020-bdfa-2bd90eb39068" />
 
 
 
@@ -89,7 +89,7 @@ An interactive shopping cart interface built with React.
 
 
 ### ⏱ Pomodoro App
-<img width="2560" height="1440" alt="pomodoro-app-react-beta vercel app_" src="https://github.com/user-attachments/assets/d6f0cef6-a620-4500-8a21-267dc321bb85" />
+<img width="100%" alt="pomodoro-app-react-beta vercel app_" src="https://github.com/user-attachments/assets/d6f0cef6-a620-4500-8a21-267dc321bb85" />
 
 
 A customizable productivity timer built with React.
@@ -99,7 +99,7 @@ A customizable productivity timer built with React.
 [🌐 Live Demo](https://pomodoro-app-react-beta.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/pomodoro-app-react)
 
 ### 🌍 Galleria Slideshow Site
-<img width="2560" height="1440" alt="galleria-slideshow-site-beta vercel app_index html" src="https://github.com/user-attachments/assets/06f95764-defb-4698-8db2-632b2e3aa350" />
+<img width="100%" alt="galleria-slideshow-site-beta vercel app_index html" src="https://github.com/user-attachments/assets/06f95764-defb-4698-8db2-632b2e3aa350" />
 
 A responsive art gallery website designed for exploring a collection of famous artworks through an interactive slideshow experience.
 
