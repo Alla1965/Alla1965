@@ -81,6 +81,8 @@ An interactive shopping cart interface built with React.
 
 
 ### ⏱ Pomodoro App
+<img width="2560" height="1440" alt="pomodoro-app-react-beta vercel app_" src="https://github.com/user-attachments/assets/d6f0cef6-a620-4500-8a21-267dc321bb85" />
+
 
 A customizable productivity timer built with React.
 
