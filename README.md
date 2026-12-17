@@ -60,6 +60,8 @@ A feature-rich note management application with searching, tags, archiving, them
 [🌐 Live Demo](https://note-taking-web-app-vinb.vercel.app/) | [💻 Source Code](https://github.com/Alla1965/note-taking-web-app)
 
 ### 🎬 Movie Search App
+<img width="2560" height="1440" alt="search-movies-ten-xi vercel app_" src="https://github.com/user-attachments/assets/fbddd1b3-b0db-465f-84d9-5a5382394134" />
+
 
 A React application for discovering movies and exploring detailed movie information.
 
