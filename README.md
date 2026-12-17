@@ -49,7 +49,8 @@ I'm currently open to **freelance frontend projects** and opportunities to colla
 ## 💻 Featured Projects
 
 ### 📝 Note Taking App
-<img width="2560" height="1440" alt="note-taking-web-app-vinb vercel app_setting" src="https://github.com/user-attachments/assets/bf2fc675-f050-442e-a38d-a7e6815802b2" />
+<img width="2560" height="1440" alt="note-taking-web-app-vinb vercel app_" src="https://github.com/user-attachments/assets/84e2f9e9-1fb0-4baa-9bf8-383d14f30769" />
+
 
 
 A feature-rich note management application with searching, tags, archiving, theme customization, and responsive UI.
